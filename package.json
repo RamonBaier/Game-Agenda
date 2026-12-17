@@ -1,0 +1,14 @@
+{
+  "name": "agenda-quest",
+  "version": "1.0.0",
+  "description": "Protótipo de agenda pessoal gamificada (HTML + CSS + TypeScript)",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "start": "tsc && node server.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}

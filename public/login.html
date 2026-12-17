@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Entrar · Agenda Quest</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="auth-page">
+  <main class="auth-card card">
+    <p class="logo">⚔️ Agenda Quest</p>
+    <h1 id="auth-title">Entrar</h1>
+    <form id="auth-form" novalidate>
+      <label>Usuário
+        <input id="username" autocomplete="username" required />
+      </label>
+      <label>Senha
+        <input id="password" type="password" autocomplete="current-password" required />
+      </label>
+      <div id="register-fields" hidden>
+        <label>Nome
+          <input id="name" autocomplete="name" />
+        </label>
+        <label>Idade
+          <input id="age" type="number" min="1" max="120" inputmode="numeric" />
+        </label>
+      </div>
+      <p id="auth-error" class="error" role="alert"></p>
+      <button id="auth-submit" class="btn" type="submit">Entrar</button>
+      <button id="auth-switch" class="btn btn-ghost" type="button">Criar uma conta</button>
+    </form>
+  </main>
+  <script type="module" src="js/pages/login.js"></script>
+</body>
+</html>

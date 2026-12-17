@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quests · Agenda Quest</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header id="topbar" class="topbar"></header>
+  <main class="container">
+    <section class="card">
+      <div class="page-head">
+        <h1>Quests</h1>
+        <button id="new-quest" class="btn" type="button">+ Nova quest</button>
+      </div>
+      <div class="tabs">
+        <button class="tab active" data-tab="pending" type="button">Pendentes</button>
+        <button class="tab" data-tab="completed" type="button">Concluídas</button>
+      </div>
+      <ul id="quest-list" class="quest-list"></ul>
+    </section>
+  </main>
+
+  <dialog id="quest-dialog" class="card dialog">
+    <form id="quest-form" novalidate>
+      <h2 id="dialog-title">Nova quest</h2>
+      <label>Título
+        <input name="title" maxlength="80" required />
+      </label>
+      <div class="grid-2">
+        <label>Data
+          <input name="date" type="date" required />
+        </label>
+        <label>Hora
+          <input name="time" type="time" required />
+        </label>
+      </div>
+      <label>Dificuldade
+        <select name="difficulty">
+          <option value="easy">Fácil (15 XP)</option>
+          <option value="medium">Médio (40 XP)</option>
+          <option value="hard">Difícil (90 XP)</option>
+        </select>
+      </label>
+      <label>Descrição
+        <textarea name="description" rows="3" required></textarea>
+      </label>
+      <label id="repeat-field" class="check">
+        <input name="repeat" type="checkbox" />
+        Repetir todos os dias por 7 dias (quest recorrente)
+      </label>
+      <p id="quest-error" class="error" role="alert"></p>
+      <div class="dialog-actions">
+        <button id="cancel-quest" class="btn btn-ghost" type="button">Cancelar</button>
+        <button class="btn" type="submit">Salvar</button>
+      </div>
+    </form>
+  </dialog>
+  <script type="module" src="js/pages/quests.js"></script>
+</body>
+</html>
